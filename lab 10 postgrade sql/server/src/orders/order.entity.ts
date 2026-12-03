@@ -45,7 +45,7 @@ export class Order {
   @Column('real')
   total: number;
 
-  @Column({ type: 'datetime', default: () => 'CURRENT_TIMESTAMP' })
+  @Column({ type: 'timestamptz', default: () => 'CURRENT_TIMESTAMP' })
   createdAt: Date;
 
   @OneToMany(() => OrderItem, (item) => item.order, { cascade: true })

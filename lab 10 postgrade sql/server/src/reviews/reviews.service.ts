@@ -4,9 +4,8 @@ import { Repository } from 'typeorm';
 import { CreateReviewDto } from './dto/create-review.dto';
 import { Review } from './review.entity';
 
-const starterReviews: Review[] = [
+const starterReviews: Partial<Review>[] = [
   {
-    id: 1,
     author: 'Elena Rostova',
     role: 'Designer, Zurich',
     rating: 5,
@@ -18,7 +17,6 @@ const starterReviews: Review[] = [
     helpful: 24,
   },
   {
-    id: 2,
     author: 'Marcus Vance',
     role: 'Creative Director, London',
     rating: 5,
@@ -30,7 +28,6 @@ const starterReviews: Review[] = [
     helpful: 19,
   },
   {
-    id: 3,
     author: 'Sora Takahashi',
     role: 'Plant Collector, Kyoto',
     rating: 5,
